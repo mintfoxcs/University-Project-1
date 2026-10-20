@@ -2,8 +2,13 @@ package org.uob.a1.gameobjects;
 
 public class Room {
 
+    private String name
+    private String description
+
+    //constuctor
     public Room(String name, String description) {
-        // TODO
+        this.name = name;
+        this.description = description;
     }
 
     public void addExit(Exit exit) {
