@@ -1,5 +1,10 @@
 IDEA:
-You are an ordinary civillian in the year 4019, aiming to earn the ability to time-travel. To obtain this, you must complete a test to prove you are worthy of wielding the talisman of time-travel. While you are taking your test, something goes drastically wrong and the talisman breaks! This sends you spiralling throughout time, landing in a random time period. You now must fight your way out, traversing through time trying to crawl back to 4019. Don't take too long though - the fragments of the talisman will only exist for so long, before they are retrieved by the TTP (time-travel police), leaving you stranded in time FOREVER.
+You are an ordinary civillian in the year 4019, aiming to earn the ability to time-travel. To obtain this, you must complete
+a test to prove you are worthy of wielding the talisman of time-travel. While you are taking your test, something goes
+drastically wrong and the talisman breaks! This sends you spiralling throughout time, landing in a random time period.
+You now must fight your way out, traversing through time trying to crawl back to 4019. Don't take too long though - the
+fragments of the talisman will only exist for so long, before they are retrieved by the TTP (time-travel police), leaving
+you stranded in time FOREVER.
 
 Milestone 1: Exit is already open, player must simply find items to open new rooms and find the exit
 Milestone 2: Exit is locked, and player need to also find all talisman fragments to escape.

@@ -1,33 +1,30 @@
 package org.uob.a1.gameobjects;
 
 public class Player { 
-    private int items;
 
-    // Constructor
-    public Player(int items)
-    {
-        this.items = items;
-    }
+    private ArrayList<Item> items = new ArrayList<>();
+
 
     // methods
-    public void addItem()
-    {
-        break;        
+    public void addItem(Item item) {
+        items.add(item);        
     }
 
-    public String getAllItems()
-    {
-        break;
+    public String getAllItems() {
+        return items;
+            
+
+    public String getItem(Item item) {
+        for(i = 0; i < items.size(); i++) {
+            if(items.get(i) == item) {
+                return items.get(i);
+            }
+        }
+        System.out.println("ITEM NOT FOUND.");
     }
 
-    public String getItem()
-    {
-        break;
-    }
-
-    public String getInventory()
-    {
-        break;
-        //System.out.println(this.getAllItems());
+    public String getInventory() {
+        for(i = 0; i < items.size(); i++) {
+            return items.get(i)) + ". ";
     }
 }

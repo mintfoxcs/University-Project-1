@@ -11,13 +11,11 @@ public class Npc {
         this.dialogue = dialogue;
     }
     //methods
-    public String getDialogue()
-    {
+    public String getDialogue() {
         return this.dialogue;  
     }
 
-    public String getName()
-    {
+    public String getName() {
         return this.name;
     }
 }
