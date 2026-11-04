@@ -1,4 +1,5 @@
 package org.uob.a1.gameobjects;
+import java.util.ArrayList;
 
 public class Player { 
 
@@ -10,21 +11,22 @@ public class Player {
         items.add(item);        
     }
 
-    public String getAllItems() {
+    public ArrayList getAllItems() {
         return items;
-            
+    }
 
-    public String getItem(Item item) {
-        for(i = 0; i < items.size(); i++) {
-            if(items.get(i) == item) {
+    public Item getItem(String item) {
+        for(int i = 0; i < items.size(); i++) {
+            if(items.get(i).getName().equalsIgnoreCase(item)) {
                 return items.get(i);
             }
         }
-        System.out.println("ITEM NOT FOUND.");
+        return null;
     }
 
     public String getInventory() {
         for(i = 0; i < items.size(); i++) {
-            return items.get(i)) + ". ";
+            return items.get(i) + ". ";
+        }
     }
 }

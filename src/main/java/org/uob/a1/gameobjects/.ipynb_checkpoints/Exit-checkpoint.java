@@ -10,7 +10,7 @@ public class Exit {
 
     
     //Constructor
-    public Exit(String name, Room destination, boolean locked, Room source, Item item) {
+    public Exit(String name, Room destination, boolean locked) {
         this.name = name;
         this.destination = destination;
         this.locked = locked;

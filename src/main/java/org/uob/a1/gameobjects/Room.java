@@ -37,8 +37,8 @@ public class Room {
     }
 
     //Geter methods
-    public Int getExit(String name) {
-        for(i = 0; i < exit.size(); i++) {
+    public int getExit(String name) {
+        for(int i = 0; i < exit.size(); i++) {
             if(exit.get(i) == name) {
                 return exit.get(i);
             }
@@ -46,8 +46,8 @@ public class Room {
         System.out.println("EXIT NOT IN THIS ROOM.");
     }
 
-    public Int getItem(String name) {
-        for(i = 0; i < Items.size(); i++) {
+    public int getItem(String name) {
+        for(int i = 0; i < Items.size(); i++) {
             if(item.get(i) == name) {
                 return item.get(i);
             }
@@ -55,11 +55,11 @@ public class Room {
         System.out.println("ITEM NOT FOUND IN INVENTORY.");
     }
 
-    public getNpc()
+    public int getNpc()
     {
-        for(i = 0; i < Npc.size(); i++) {
+        for(int i = 0; i < Npc.size(); i++) {
             if(Npc.get(i) == name) {
-                return Npc.get(i)];
+                return Npc.get(i);
             }
         }
         System.out.println("NPC NOT FOUND IN THIS ROOM.");
