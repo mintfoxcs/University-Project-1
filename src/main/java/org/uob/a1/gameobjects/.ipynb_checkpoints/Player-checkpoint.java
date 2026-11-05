@@ -25,8 +25,9 @@ public class Player {
     }
 
     public String getInventory() {
-        for(i = 0; i < items.size(); i++) {
+        for(int i = 0; i < items.size(); i++) {
             return items.get(i) + ". ";
         }
+        return null;
     }
 }

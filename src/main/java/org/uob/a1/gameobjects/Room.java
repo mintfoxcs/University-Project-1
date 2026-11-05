@@ -1,12 +1,13 @@
 package org.uob.a1.gameobjects;
+import java.util.ArrayList;
 
 public class Room {
 
     private String name;
     private String description;
-    private ArrayList<Exit> exit = new ArrayList<>();
+    private ArrayList<Exit> exits = new ArrayList<>();
     private ArrayList<Npc> Npc = new ArrayList<>();
-    private ArrayList<Items> items = new Arraylist<>();
+    private ArrayList<Item> items = new ArrayList<>();
 
     //constuctor
     public Room(String name, String description) {
@@ -21,7 +22,7 @@ public class Room {
     
     //Add + Remove methods
     public void addExit(Exit exit) {
-        exit.add(exit);
+        exits.add(exit);
     }
 
     public void addItem(Item item) {
@@ -32,37 +33,37 @@ public class Room {
         Npc.add(npc);
     }
 
-    public void removeItem() {
+    public void removeItem(Item item) {
         items.remove(item);
     }
 
-    //Geter methods
-    public int getExit(String name) {
-        for(int i = 0; i < exit.size(); i++) {
-            if(exit.get(i) == name) {
-                return exit.get(i);
+    //Getter methods
+    public Exit getExit(String name) {
+        for(int i = 0; i < exits.size(); i++) {
+            if(exits.get(i).getName().equalsIgnoreCase(name)) {
+                return exits.get(i);
             }
         }
-        System.out.println("EXIT NOT IN THIS ROOM.");
+        return null;
     }
 
-    public int getItem(String name) {
-        for(int i = 0; i < Items.size(); i++) {
-            if(item.get(i) == name) {
-                return item.get(i);
+    public Item getItem(String name) {
+        for(int i = 0; i < items.size(); i++) {
+            if(items.get(i).getName().equalsIgnoreCase(name)) {
+                return items.get(i);
             }
         }
-        System.out.println("ITEM NOT FOUND IN INVENTORY.");
+        return null;
     }
 
-    public int getNpc()
+    public Npc getNpc()
     {
         for(int i = 0; i < Npc.size(); i++) {
-            if(Npc.get(i) == name) {
+            if(Npc.get(i).getName().equalsIgnoreCase(name)) {
                 return Npc.get(i);
             }
         }
-        System.out.println("NPC NOT FOUND IN THIS ROOM.");
+        return null;
     }
 
     
