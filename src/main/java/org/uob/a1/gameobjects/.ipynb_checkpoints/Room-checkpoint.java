@@ -6,7 +6,7 @@ public class Room {
     private String name;
     private String description;
     private ArrayList<Exit> exits = new ArrayList<>();
-    private ArrayList<Npc> Npc = new ArrayList<>();
+    private ArrayList<Npc> npcs = new ArrayList<>();
     private ArrayList<Item> items = new ArrayList<>();
 
     //constuctor
@@ -17,12 +17,28 @@ public class Room {
 
     public String toString()
     {
-        return "lol";
+        String allExits = "";
+        for(int i = 0; i < exits.size(); i++) {
+            allExits = allExits + exits.get(i).getName() + ", ";
+        }
+
+        String allItems = "";
+        for(int i = 0; i < items.size(); i++) {
+            allItems = allItems + items.get(i).getName() + ", ";
+        }
+
+        String allNpcs = "";
+        for(int i = 0; i < npcs.size(); i++) {
+            allNpcs = allNpcs + npcs.get(i).getName() + ", ";
+        }
+        
+        return "NAME: " + name + ". DESCRIPTION: " + description + ". EXITS: " + allExits + ". ITEMS: " + allItems + ". NPCS: " + allNpcs + ".";
     }
     
     //Add + Remove methods
     public void addExit(Exit exit) {
         exits.add(exit);
+        exit.setSource(this);
     }
 
     public void addItem(Item item) {
@@ -30,7 +46,7 @@ public class Room {
     }
 
     public void addNpc(Npc npc) {
-        Npc.add(npc);
+        npcs.add(npc);
     }
 
     public void removeItem(Item item) {
@@ -56,11 +72,11 @@ public class Room {
         return null;
     }
 
-    public Npc getNpc()
+    public Npc getNpc(String name)
     {
-        for(int i = 0; i < Npc.size(); i++) {
-            if(Npc.get(i).getName().equalsIgnoreCase(name)) {
-                return Npc.get(i);
+        for(int i = 0; i < npcs.size(); i++) {
+            if(npcs.get(i).getName().equalsIgnoreCase(name)) {
+                return npcs.get(i);
             }
         }
         return null;

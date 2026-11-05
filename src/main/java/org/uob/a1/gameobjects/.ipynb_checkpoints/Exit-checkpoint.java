@@ -14,8 +14,6 @@ public class Exit {
         this.name = name;
         this.destination = destination;
         this.locked = locked;
-        this.source = source;
-        this.item = item;
     }
 
     //Getters + Setters

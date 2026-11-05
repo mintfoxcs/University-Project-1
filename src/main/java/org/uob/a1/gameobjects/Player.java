@@ -25,9 +25,15 @@ public class Player {
     }
 
     public String getInventory() {
+        String result = "";
+        
         for(int i = 0; i < items.size(); i++) {
-            return items.get(i) + ". ";
+            result = result + items.get(i).getName() + ". ";
         }
-        return null;
+        
+        if(result.isEmpty()) {
+            return "NO ITEMS IN INVENTORY.";
+        }
+        return result;
     }
 }
