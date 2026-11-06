@@ -120,6 +120,7 @@ public class Parser {
                 }
                 else {
                     map.setCurrentRoom(exit2.getDestination());
+                    map.getScore().move();
                     return "MOVED INTO " + map.getCurrentRoom().toString();
                 }
             
