@@ -17,13 +17,12 @@ public class Parser {
             //Commands with 1 word
             
             case "quit":
-            
             case "exit":
                 map.setRunning(false);
                 return "SHUTTING DOWN.";
             
             case "help":
-                return "STATEMENTS: quit/exit - exits the game." + "\n" + "move <direction> - moves the player in any direction of your choosing." + "\n" + "look - see display information of a room/item." + "\n" + "take/get - grab an item if available." + "\n" + "use/activate <item> - use an item in your inventory." + "\n" + "talk/talk to <npc> - chat to an NPC if you are in the same room." + "\n" + "score - check your current score." + "\n" + "inventory - see the contents of your inventory.";
+                return "STATEMENTS:" + "\n" + "quit/exit - exits the game." + "\n" + "move <direction> - moves the player in any direction of your choosing." + "\n" + "look - see display information of a room/item." + "\n" + "take/get - grab an item if available." + "\n" + "use/activate <item> - use an item in your inventory." + "\n" + "talk/talk to <npc> - chat to an NPC if you are in the same room." + "\n" + "score - check your current score." + "\n" + "inventory - see the contents of your inventory.";
             
             case "score":
                 return "SCORE: " + map.getScore().getScore();

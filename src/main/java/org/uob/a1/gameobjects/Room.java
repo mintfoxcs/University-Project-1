@@ -32,7 +32,7 @@ public class Room {
             allNpcs = allNpcs + npcs.get(i).getName() + ", ";
         }
         
-        return "NAME: " + name + ". DESCRIPTION: " + description + ". EXITS: " + allExits + ". ITEMS: " + allItems + ". NPCS: " + allNpcs + ".";
+        return "NAME: " + name + "\n" + "DESCRIPTION: " + description + "\n" + "EXITS: " + allExits + "\n" + "ITEMS: " + allItems + "\n" + "NPCS: " + allNpcs;
     }
     
     //Add + Remove methods
