@@ -48,8 +48,5 @@ public class Exit {
     public void setItem(Item item) {
         this.item = item;
     }
-
-
-
     
 }

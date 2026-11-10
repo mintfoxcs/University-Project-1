@@ -9,7 +9,7 @@ public class Item {
     private String type;
     private Object target;
 
-    //*Constructor*//
+    //Constructor
     public Item(String name, String description, Room usedIn, String usedText, String type, Object target) {
         this.name = name;
         this.description = description;
@@ -19,7 +19,7 @@ public class Item {
         this.target = target;
     }
 
-    //*Getter Methods*//
+    //Getter Methods
     public String getName() {
         return name;
     }

@@ -6,7 +6,7 @@ public class Player {
     private ArrayList<Item> items = new ArrayList<>();
 
 
-    // methods
+    //Methods
     public void addItem(Item item) {
         items.add(item);        
     }

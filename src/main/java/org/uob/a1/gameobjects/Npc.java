@@ -5,12 +5,12 @@ public class Npc {
     private String name;
     private String dialogue;
 
-    //constructor
+    //Constructor
     public Npc(String name, String dialogue) {
         this.name = name;
         this.dialogue = dialogue;
     }
-    //methods
+    //Getter Methods
     public String getDialogue() {
         return this.dialogue;  
     }

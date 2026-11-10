@@ -8,6 +8,7 @@ public class Parser {
 
     public Parser() {}
 
+    //Main parse method
     public String parse(Map map, String input) {
         input = input.toLowerCase();
         input = input.trim();
@@ -22,13 +23,16 @@ public class Parser {
                 return "SHUTTING DOWN.";
             
             case "help":
-                return "STATEMENTS:" + "\n" + "quit/exit - exits the game." + "\n" + "move <direction> - moves the player in any direction of your choosing." + "\n" + "look - see display information of a room/item." + "\n" + "take/get - grab an item if available." + "\n" + "use/activate <item> - use an item in your inventory." + "\n" + "talk/talk to <npc> - chat to an NPC if you are in the same room." + "\n" + "score - check your current score." + "\n" + "inventory - see the contents of your inventory.";
+                return "STATEMENTS:" + "\n" + "quit/exit - exits the game." + "\n" + "move <direction> - moves the player in any direction of your choosing." + "\n" + "look - see display information of a room/item." + "\n" + "take/get - grab an item if available." + "\n" + "use/activate <item> - use an item in your inventory." + "\n" + "talk/talk to <npc> - chat to an NPC if you are in the same room." + "\n" + "score - check your current score." + "\n" + "inventory - see the contents of your inventory." + "\n" + "map - View a map of the realms you have visited/are yet to visit.";
             
             case "score":
                 return "SCORE: " + map.getScore().getScore();
             
             case "inventory":
                 return map.getPlayer().getInventory();
+
+            case "map":
+                return map.drawMap();
             
             //Commands with 2 words
             
@@ -49,7 +53,7 @@ public class Parser {
             case "take":
             case "get":
                 if(parts.length == 1) {
-                    return "NO ITEM";
+                    return "SPECIFY THE ITEM YOU WANT TO TAKE.";
                 }
                 else {
                     Item found = map.getCurrentRoom().getItem(parts[1]);
@@ -80,12 +84,15 @@ public class Parser {
 
                 if(found.getType().equalsIgnoreCase("key")) {
                     Exit door = (Exit) found.getTarget();
-                    if(door.getLocked()) {
-                        door.setLocked(false);
-                        map.getScore().unlock();    
+                    if(!door.getLocked()) {
+                        return "ITEM ALREADY USED.";    
                         }
+                    else {
+                        door.setLocked(false);
+                        map.getScore().unlock();
+                        return "ITEM USED: " + found.getUsedText();
                     }
-                    return "ITEM USED: " + found.getUsedText();
+                }
 
             case "talk":
                 if(parts.length == 1) {

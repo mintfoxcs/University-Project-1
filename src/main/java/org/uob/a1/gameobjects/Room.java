@@ -9,14 +9,14 @@ public class Room {
     private ArrayList<Npc> npcs = new ArrayList<>();
     private ArrayList<Item> items = new ArrayList<>();
 
-    //constuctor
+    //Constuctor
     public Room(String name, String description) {
         this.name = name;
         this.description = description;
     }
 
-    public String toString()
-    {
+    //Printing room information
+    public String toString() {
         String allExits = "";
         for(int i = 0; i < exits.size(); i++) {
             allExits = allExits + exits.get(i).getName() + ", ";
@@ -82,5 +82,7 @@ public class Room {
         return null;
     }
 
-    
+    public String getName() {
+        return name;
+    }
 }
