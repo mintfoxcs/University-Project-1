@@ -57,7 +57,7 @@ public class Map {
         Item Item2 = new Item("Old Boot","A wet, soggy old boot. Nothing special about it. Doesn't seem like it will be of any use...",null,"X","misc",null);
         R3.addItem(Item2);
         
-        Npc Boss = new Npc("Captain","X");
+        Npc Boss = new Npc("Captain","Well i've never seen anyone like you in all my days! You've joined us at a bad time you little scallywag - our ships about to gto down! I suggest you use that little time gizmo thing you have.... AND GET OUT WHILE YOU CAN!");
         R5.addNpc(Boss);
 
         currentRoom = R0;
